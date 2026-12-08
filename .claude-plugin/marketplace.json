@@ -1,0 +1,13 @@
+{
+  "name": "animate-skill",
+  "owner": { "name": "Charlie Hills", "url": "https://charliehills.ai" },
+  "plugins": [
+    {
+      "name": "animate-skill",
+      "source": ".",
+      "version": "1.0.0",
+      "description": "Drag in a picture, ask for anything, and Claude draws every frame in code, then makes a vertical mp4. Ships a hand-made drawing kit so results look painted, not coded. No After Effects, no AI images.",
+      "metadata": { "categories": ["design"], "tags": ["animation", "motion graphics", "video", "canvas", "generative art"] }
+    }
+  ]
+}

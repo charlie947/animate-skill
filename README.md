@@ -18,8 +18,13 @@ Every frame above was drawn by Claude with this skill: wobbly hand-made edges, l
 
 **Claude Code (renders the mp4):**
 ```bash
+claude plugin marketplace add charlie947/animate-skill
+claude plugin install animate-skill@animate-skill
+```
+Or copy it in by hand:
+```bash
 git clone https://github.com/charlie947/animate-skill
-cp -R animate-skill/animate ~/.claude/skills/
+cp -R animate-skill/skills/animate ~/.claude/skills/
 cd ~/.claude/skills/animate && npm i puppeteer
 ```
 You also need Node.js 22+ and FFmpeg (`brew install ffmpeg` on a Mac). Start a new session and type `/animate`.
@@ -57,12 +62,12 @@ The skill ships `kit.js`, a small drawing kit, and these rules:
 Open any of these in Chrome to watch it play, or render it to an mp4:
 
 ```bash
-node ~/.claude/skills/animate/render.js animate/examples/balloon-sunrise.html balloon.mp4 15 30
+node ~/.claude/skills/animate/render.js skills/animate/examples/balloon-sunrise.html balloon.mp4 15 30
 ```
 
-- `animate/examples/balloon-sunrise.html`: balloon at sunrise, close then pull-out
-- `animate/examples/fox-scene.html`: a fox in falling snow
-- `animate/examples/cat-scene.html`: a cat at a rainy window
+- `skills/animate/examples/balloon-sunrise.html`: balloon at sunrise, close then pull-out
+- `skills/animate/examples/fox-scene.html`: a fox in falling snow
+- `skills/animate/examples/cat-scene.html`: a cat at a rainy window
 
 ![A fox in falling snow and a cat at a rainy window](assets/fox-cat.jpg)
 
